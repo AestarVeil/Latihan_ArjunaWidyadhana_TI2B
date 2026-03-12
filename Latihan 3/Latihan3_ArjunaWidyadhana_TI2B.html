@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tugas HTML Image Map</title>
+</head>
+
+<body style="font-family: Arial; margin:20px;">
+
+<h1 style="text-align:center;">Tugas HTML Image Map dan Hyperlink</h1>
+
+<!-- 1. Gambar dengan Table Layout -->
+<h2 style="color:darkblue;">1. Menampilkan Gambar dengan Table</h2>
+
+<table style="border:1px solid black; margin:auto;">
+<tr>
+<td style="padding:10px; text-align:center;">
+<img src="w3schools.png" style="width:250px;">
+</td>
+</tr>
+</table>
+
+
+<!-- 2. Image Map -->
+<h2 style="color:darkblue;">2. Image Map</h2>
+
+<p style="font-size:16px;">
+Klik lingkaran merah untuk menuju W3Schools dan klik area kotak untuk menuju website PNJ
+</p>
+
+<img src="logo.jpg" usemap="#pnjmap" style="width:300px;">
+
+<map name="pnjmap">
+
+<!-- RECT -->
+<area shape="rect"
+coords="50,80,250,220"
+href="https://www.pnj.ac.id"
+target="_blank">
+
+<!-- CIRCLE -->
+<area shape="circle"
+coords="80,60,30"
+href="https://www.w3schools.com"
+target="_blank">
+
+</map>
+
+
+<!-- 3. Hyperlink Target -->
+<h2 style="color:darkblue;">3. Hyperlink Target</h2>
+
+<p style="font-size:16px;">
+<a href="https://www.wikipedia.org" target="_blank" style="color:blue;">
+Link ke Wikipedia (_blank)
+</a>
+</p>
+
+<p style="font-size:16px;">
+<a href="https://www.cnn.com" target="_self" style="color:green;">
+Link ke CNN (_self)
+</a>
+</p>
+
+<p style="font-size:16px;">
+<a href="https://www.bbc.com" target="_parent" style="color:red;">
+Link ke BBC (_parent)
+</a>
+</p>
+
+
+<!-- 4. Bookmark -->
+<h2 style="color:darkblue;">4. Bookmark</h2>
+
+<p style="font-size:16px;">
+<a href="#berita" style="color:purple;">Klik untuk menuju Berita Teknologi Terkini</a>
+</p>
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+<h2 id="berita" style="color:darkred;">Berita Teknologi Terkini</h2>
+
+<p style="text-align:justify;">
+Perkembangan teknologi informasi saat ini semakin pesat dan mempengaruhi berbagai aspek kehidupan manusia.
+Internet memungkinkan orang di seluruh dunia untuk berkomunikasi dan bertukar informasi secara instan.
+</p>
+
+<p style="text-align:justify;">
+Perusahaan teknologi besar terus mengembangkan inovasi baru seperti kecerdasan buatan, cloud computing,
+dan Internet of Things. Teknologi tersebut membantu meningkatkan efisiensi kerja serta mempercepat
+pengolahan data dalam berbagai bidang.
+</p>
+
+<p style="text-align:justify;">
+Di bidang pendidikan, teknologi digital juga memungkinkan proses pembelajaran dilakukan secara daring.
+Mahasiswa dapat mengakses materi kuliah, video pembelajaran, serta forum diskusi melalui internet.
+</p>
+
+<p style="text-align:justify;">
+Namun perkembangan teknologi juga membawa tantangan baru seperti keamanan data dan privasi pengguna.
+Oleh karena itu masyarakat perlu meningkatkan literasi digital agar dapat menggunakan teknologi
+secara bijak dan bertanggung jawab.
+</p>
+
+<p style="text-align:justify;">
+Ke depan teknologi diprediksi akan terus berkembang dan memberikan dampak besar bagi kehidupan manusia
+di berbagai sektor seperti kesehatan, pendidikan, bisnis, dan komunikasi global.
+</p>
+<br><br><br><br><br><br><br><br>
+</body>
+</html>
